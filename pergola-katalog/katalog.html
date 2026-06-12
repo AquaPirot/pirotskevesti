@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="utf-8">
+<title>Luxara — Katalog pergola 2026</title>
+<style>
+/* ===== Fontovi ===== */
+@font-face { font-family:'Montserrat'; font-weight:300; src:url('fonts/Montserrat-300.ttf'); }
+@font-face { font-family:'Montserrat'; font-weight:400; src:url('fonts/Montserrat-400.ttf'); }
+@font-face { font-family:'Montserrat'; font-weight:600; src:url('fonts/Montserrat-600.ttf'); }
+@font-face { font-family:'Montserrat'; font-weight:700; src:url('fonts/Montserrat-700.ttf'); }
+@font-face { font-family:'Montserrat'; font-weight:800; src:url('fonts/Montserrat-800.ttf'); }
+@font-face { font-family:'Cormorant'; font-weight:400; src:url('fonts/CormorantGaramond-400.ttf'); }
+@font-face { font-family:'Cormorant'; font-weight:400; font-style:italic; src:url('fonts/CormorantGaramond-400i.ttf'); }
+@font-face { font-family:'Cormorant'; font-weight:500; src:url('fonts/CormorantGaramond-500.ttf'); }
+@font-face { font-family:'Cormorant'; font-weight:600; src:url('fonts/CormorantGaramond-600.ttf'); }
+
+/* ===== Paleta =====
+   antracit  #1b1e21 / #24282c
+   zlato     #c8a24b / #e3cb8d
+   slonovača #f6f3ec
+*/
+@page { size:A4; margin:0; }
+* { margin:0; padding:0; box-sizing:border-box; }
+html,body { font-family:'Montserrat',sans-serif; color:#3a3f44; }
+
+.page { width:210mm; height:297mm; page-break-after:always; position:relative; overflow:hidden; background:#ffffff; }
+.page.dark { background:#1b1e21; color:#e9e5dc; }
+.page:last-child { page-break-after:auto; }
+
+.pad { position:absolute; top:0; left:0; right:0; bottom:0; padding:18mm 18mm 22mm 18mm; }
+
+/* ===== Zajednički elementi ===== */
+.kicker { font-size:8pt; font-weight:700; letter-spacing:0.32em; text-transform:uppercase; color:#b08d3e; }
+.rule { width:14mm; height:0.6mm; background:#c8a24b; margin:4mm 0 6mm 0; }
+h2.title { font-size:26pt; font-weight:800; letter-spacing:0.06em; color:#1b1e21; text-transform:uppercase; }
+.dark h2.title { color:#f1ece1; }
+.lede { font-family:'Cormorant',serif; font-style:italic; font-size:14pt; color:#8a8270; margin-top:2mm; }
+
+.footer { position:absolute; bottom:9mm; left:18mm; right:18mm; font-size:7pt; letter-spacing:0.22em; text-transform:uppercase; color:#9aa0a6; border-top:0.3mm solid #e3ded2; padding-top:3mm; }
+.footer .pageno { float:right; color:#b08d3e; font-weight:700; }
+.dark .footer { color:#6f7479; border-top-color:#34383c; }
+
+/* ===== Naslovna ===== */
+.cover-frame { position:absolute; top:8mm; left:8mm; right:8mm; bottom:8mm; border:0.35mm solid #c8a24b; }
+.cover-inner { position:absolute; top:0; left:0; right:0; text-align:center; }
+.cover-brand { font-size:44pt; font-weight:800; letter-spacing:0.30em; color:#f1ece1; margin-left:0.30em; }
+.cover-sub { font-size:11pt; font-weight:600; letter-spacing:0.46em; color:#c8a24b; text-transform:uppercase; margin-top:5mm; margin-left:0.46em; }
+.cover-tag { font-family:'Cormorant',serif; font-style:italic; font-size:16pt; color:#b9b2a2; margin-top:7mm; }
+.cover-top { font-size:8pt; font-weight:600; letter-spacing:0.40em; color:#8d9298; text-transform:uppercase; margin-left:0.40em; }
+.gold-line { width:32mm; height:0.5mm; background:#c8a24b; margin:8mm auto 0 auto; }
+.cover-bottom { position:absolute; bottom:16mm; left:0; right:0; text-align:center; font-size:8pt; font-weight:600; letter-spacing:0.34em; text-transform:uppercase; color:#c8a24b; margin-left:0.34em; }
+.cover-art { position:absolute; bottom:34mm; left:0; right:0; text-align:center; }
+
+/* ===== Sekcijski tekst ===== */
+p.body { font-size:9.5pt; font-weight:300; line-height:1.75; color:#4a5057; text-align:justify; }
+.dark p.body { color:#b9bdc1; }
+
+/* ===== Benefiti (str. 2) ===== */
+.benefits { width:100%; border-collapse:separate; border-spacing:4mm 4mm; margin:0 -4mm; }
+.benefit { width:50%; background:#f8f5ee; border:0.3mm solid #e8e2d3; padding:7mm; vertical-align:top; }
+.benefit .num { font-family:'Cormorant',serif; font-size:21pt; font-weight:600; color:#c8a24b; line-height:1; }
+.benefit h4 { font-size:10pt; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:#1b1e21; margin:3mm 0 2.5mm 0; }
+.benefit p { font-size:8.5pt; font-weight:300; line-height:1.65; color:#5a6066; }
+
+/* ===== Stranice modela ===== */
+.model-head { margin-bottom:6mm; }
+.art-box { border:0.3mm solid #e3ded2; background:#fbf9f4; text-align:center; padding:6mm 4mm; }
+.dark .art-box { border-color:#34383c; background:#222629; }
+.model-cols { width:100%; border-collapse:collapse; margin-top:7mm; }
+.model-cols td { vertical-align:top; }
+.model-desc { width:52%; padding-right:8mm; }
+.model-specs { width:48%; }
+.spec-list { width:100%; border-collapse:collapse; }
+.spec-list td { font-size:8.5pt; padding:2.6mm 0; border-bottom:0.25mm solid #e8e2d3; vertical-align:top; }
+.spec-list td.k { color:#8a8f95; font-weight:400; width:42%; padding-right:4mm; }
+.spec-list td.v { color:#23272b; font-weight:600; }
+.dims { margin-top:6mm; }
+.dim-chip { display:inline-block; border:0.3mm solid #c8a24b; padding:2.4mm 4.5mm; margin:0 2.5mm 2.5mm 0; font-size:8pt; font-weight:600; letter-spacing:0.08em; color:#8a6d23; }
+.model-no { font-family:'Cormorant',serif; font-size:60pt; font-weight:500; color:#eee8da; position:absolute; top:12mm; right:18mm; line-height:1; }
+
+/* ===== Tabela specifikacija ===== */
+table.specs { width:100%; border-collapse:collapse; margin-top:8mm; }
+table.specs th, table.specs td { font-size:8pt; padding:3mm 3.5mm; text-align:left; }
+table.specs thead th { background:#1b1e21; color:#f1ece1; font-weight:700; letter-spacing:0.10em; text-transform:uppercase; font-size:7.5pt; }
+table.specs thead th.gold { color:#c8a24b; }
+table.specs tbody td { border-bottom:0.25mm solid #e8e2d3; color:#3a3f44; }
+table.specs tbody td.k { color:#8a8f95; width:28%; }
+table.specs tbody td strong { font-weight:600; color:#23272b; }
+table.specs tbody tr:nth-child(even) td { background:#faf8f2; }
+
+/* ===== Boje i oprema ===== */
+.swatches { margin-top:5mm; }
+.swatch { display:inline-block; width:30mm; margin:0 5mm 6mm 0; text-align:center; vertical-align:top; }
+.swatch .c { width:20mm; height:20mm; border-radius:50%; margin:0 auto 3mm auto; border:0.3mm solid #d9d3c4; }
+.swatch .n { font-size:7.5pt; font-weight:700; letter-spacing:0.10em; color:#23272b; text-transform:uppercase; }
+.swatch .d { font-size:7pt; color:#8a8f95; margin-top:1mm; }
+.opt-table { width:100%; border-collapse:separate; border-spacing:0 3mm; }
+.opt-table td.ic { width:12mm; vertical-align:top; padding-top:1mm; }
+.opt-table td.tx { vertical-align:top; padding-left:3mm; }
+.opt-table h5 { font-size:9pt; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:#1b1e21; }
+.opt-table p { font-size:8pt; font-weight:300; line-height:1.55; color:#5a6066; margin-top:1mm; }
+.gold-dot { width:8mm; height:8mm; border-radius:50%; background:#f3ead4; border:0.3mm solid #c8a24b; text-align:center; font-size:9pt; line-height:8mm; color:#8a6d23; font-weight:700; }
+
+/* ===== Kontakt ===== */
+.contact-card { border:0.35mm solid #c8a24b; padding:10mm 12mm; margin-top:10mm; }
+.contact-row { font-size:10pt; font-weight:300; color:#d6d1c5; padding:3mm 0; border-bottom:0.25mm solid #2e3236; }
+.contact-row:last-child { border-bottom:none; }
+.contact-row .lbl { display:inline-block; width:38mm; font-size:7.5pt; font-weight:700; letter-spacing:0.22em; text-transform:uppercase; color:#c8a24b; }
+.steps { width:100%; border-collapse:collapse; margin-top:6mm; }
+.steps td { vertical-align:top; width:25%; padding-right:5mm; }
+.steps .num { font-family:'Cormorant',serif; font-size:20pt; color:#c8a24b; }
+.steps h5 { font-size:8pt; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:#f1ece1; margin:1.5mm 0; }
+.steps p { font-size:7.5pt; font-weight:300; line-height:1.6; color:#9ba0a5; }
+</style>
+</head>
+<body>
+
+<!-- ============================================================ -->
+<!-- STRANA 1 — NASLOVNA                                          -->
+<!-- ============================================================ -->
+<div class="page dark">
+  <div class="cover-frame"></div>
+  <div class="cover-inner" style="top:34mm;">
+    <div class="cover-top">AG Group predstavlja</div>
+    <div class="cover-brand" style="margin-top:12mm;">LUXARA</div>
+    <div class="cover-sub">Bioklimatske pergole</div>
+    <div class="gold-line"></div>
+    <div class="cover-tag">Luksuz života na otvorenom</div>
+  </div>
+  <div class="cover-art">
+    <svg width="150mm" height="92mm" viewBox="0 0 800 490">
+      <g stroke="#c8a24b" fill="none" stroke-width="3" stroke-linecap="round">
+        <!-- krovni ram (kosa projekcija) -->
+        <path d="M120 180 L600 180 L750 100 L270 100 Z"/>
+        <path d="M120 180 L120 168 L600 168 L600 180" stroke-width="2.4"/>
+        <path d="M600 168 L750 88 L750 100" stroke-width="2.4"/>
+        <path d="M270 100 L270 88 L750 88" stroke-width="2.4"/>
+        <path d="M120 168 L270 88" stroke-width="2.4"/>
+        <!-- lamele -->
+        <g stroke-width="2.2" opacity="0.9">
+          <path d="M150 164 L630 164 M158 156 L638 156"/>
+          <path d="M186 145 L666 145 M194 137 L674 137"/>
+          <path d="M222 126 L702 126 M230 118 L710 118"/>
+          <path d="M258 107 L738 107 M266 99 L746 99"/>
+        </g>
+        <!-- stubovi -->
+        <path d="M126 180 L126 432" stroke-width="5"/>
+        <path d="M594 180 L594 432" stroke-width="5"/>
+        <path d="M744 100 L744 372" stroke-width="3.4" opacity="0.65"/>
+        <path d="M276 100 L276 372" stroke-width="3.4" opacity="0.45"/>
+        <!-- tlo -->
+        <path d="M60 436 L700 436" stroke-width="1.6" opacity="0.55"/>
+        <path d="M700 436 L790 376" stroke-width="1.6" opacity="0.4"/>
+      </g>
+    </svg>
+  </div>
+  <div class="cover-bottom">Katalog 2026 &nbsp;·&nbsp; luxara.aggroup.rs</div>
+</div>
+
+<!-- ============================================================ -->
+<!-- STRANA 2 — O NAMA / ZAŠTO LUXARA                             -->
+<!-- ============================================================ -->
+<div class="page">
+  <div class="pad">
+    <div class="kicker">Dobrodošli</div>
+    <div class="rule"></div>
+    <h2 class="title">Vaša terasa.<br>Bez kompromisa.</h2>
+    <p class="lede">Arhitektura senke, svetlosti i vazduha — po vašoj meri.</p>
+
+    <table style="width:100%; border-collapse:collapse; margin-top:8mm;">
+      <tr>
+        <td style="width:50%; vertical-align:top; padding-right:7mm;">
+          <p class="body">LUXARA je premium linija bioklimatskih pergola brenda AG Group, stvorena za one koji od svog spoljnog prostora očekuju isto što i od enterijera — eleganciju, udobnost i besprekornu funkciju. Svaka pergola se projektuje i izrađuje po meri, od arhitektonskog aluminijuma najviše klase, i prilagođava se vašem objektu do poslednjeg milimetra.</p>
+        </td>
+        <td style="width:50%; vertical-align:top;">
+          <p class="body">Rotirajuće lamele krova omogućavaju vam da u svakom trenutku upravljate suncem, senkom i prirodnom ventilacijom — a kada padne kiša, krov se zatvara u potpuno vodonepropusnu površinu sa skrivenim odvodom kroz stubove. Jednim dodirom, vaša terasa postaje salon na otvorenom. Tokom cele godine.</p>
+        </td>
+      </tr>
+    </table>
+
+    <table class="benefits" style="margin-top:9mm;">
+      <tr>
+        <td class="benefit">
+          <div class="num">01</div>
+          <h4>Izrada po meri</h4>
+          <p>Svaki projekat počinje izlaskom na teren i preciznim merenjem. Konstrukcija, boja i oprema prilagođavaju se vašem prostoru i arhitekturi objekta.</p>
+        </td>
+        <td class="benefit">
+          <div class="num">02</div>
+          <h4>Vrhunski materijali</h4>
+          <p>Ekstrudirani aluminijum sa elektrostatičkom plastifikacijom, nerđajući spojevi i motorni sistemi vodećih evropskih proizvođača.</p>
+        </td>
+      </tr>
+      <tr>
+        <td class="benefit">
+          <div class="num">03</div>
+          <h4>365 dana sezone</h4>
+          <p>Zatvoren krov, zip screen zavese, klizna stakla i grejači pretvaraju letnju terasu u prostor koji koristite i zimi — bez građevinske dozvole.</p>
+        </td>
+        <td class="benefit">
+          <div class="num">04</div>
+          <h4>Pametno upravljanje</h4>
+          <p>Daljinski upravljač, mobilna aplikacija i senzori kiše, vetra i snega. Pergola sama reaguje na vremenske uslove — i kada niste kod kuće.</p>
+        </td>
+      </tr>
+    </table>
+
+    <div class="footer">Luxara — Bioklimatske pergole · Katalog 2026 <span class="pageno">02</span></div>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- STRANA 3 — MODEL AERO                                        -->
+<!-- ============================================================ -->
+<div class="page">
+  <div class="model-no">01</div>
+  <div class="pad">
+    <div class="model-head">
+      <div class="kicker">Model 01 · Samostojeća bioklimatska pergola</div>
+      <div class="rule"></div>
+      <h2 class="title">Luxara Aero</h2>
+      <p class="lede">Slobodna forma — postavite je gde god poželite.</p>
+    </div>
+
+    <div class="art-box">
+      <svg width="150mm" height="74mm" viewBox="0 0 800 395">
+        <g stroke="#2b2f33" fill="none" stroke-width="3" stroke-linecap="round">
+          <path d="M120 150 L600 150 L750 70 L270 70 Z"/>
+          <path d="M120 150 L120 138 L600 138 L600 150" stroke-width="2.4"/>
+          <path d="M600 138 L750 58 L750 70" stroke-width="2.4"/>
+          <path d="M270 70 L270 58 L750 58" stroke-width="2.4"/>
+          <path d="M120 138 L270 58" stroke-width="2.4"/>
+          <g stroke-width="2" stroke="#b08d3e">
+            <path d="M150 134 L630 134 M158 126 L638 126"/>
+            <path d="M186 115 L666 115 M194 107 L674 107"/>
+            <path d="M222 96 L702 96 M230 88 L710 88"/>
+            <path d="M258 77 L738 77 M266 69 L746 69"/>
+          </g>
+          <path d="M126 150 L126 360" stroke-width="5"/>
+          <path d="M594 150 L594 360" stroke-width="5"/>
+          <path d="M744 70 L744 305" stroke-width="3.2" opacity="0.6"/>
+          <path d="M276 70 L276 305" stroke-width="3.2" opacity="0.4"/>
+          <path d="M60 364 L700 364" stroke-width="1.4" opacity="0.5"/>
+          <path d="M700 364 L790 308" stroke-width="1.4" opacity="0.35"/>
+        </g>
+      </svg>
+    </div>
+
+    <table class="model-cols">
+      <tr>
+        <td class="model-desc">
+          <p class="body">AERO je samostojeća pergola na četiri stuba — ostrvo hlada u dvorištu, pored bazena ili u bašti restorana. Bioklimatski krov sa lamelama koje rotiraju od 0° do 135° pruža potpunu kontrolu nad svetlom i ventilacijom, dok zatvorena pozicija obezbeđuje stopostotnu zaštitu od kiše.</p>
+          <p class="body" style="margin-top:4mm;">Modularna konstrukcija omogućava spajanje više polja u jedinstvenu celinu praktično neograničene površine — idealno za ugostiteljske objekte.</p>
+          <div class="dims">
+            <span class="dim-chip">Širina do 4,5 m</span>
+            <span class="dim-chip">Dubina do 6,0 m</span>
+            <span class="dim-chip">Visina do 3,0 m</span>
+          </div>
+        </td>
+        <td class="model-specs">
+          <table class="spec-list">
+            <tr><td class="k">Konstrukcija</td><td class="v">Ekstrudirani aluminijum, plastificiran</td></tr>
+            <tr><td class="k">Krov</td><td class="v">Rotirajuće lamele 0–135°</td></tr>
+            <tr><td class="k">Odvod kišnice</td><td class="v">Integrisan, kroz stubove</td></tr>
+            <tr><td class="k">Pogon</td><td class="v">Motor 24 V, daljinski + aplikacija</td></tr>
+            <tr><td class="k">Otpornost na vetar</td><td class="v">do 120 km/h</td></tr>
+            <tr><td class="k">Nosivost snega</td><td class="v">do 180 kg/m²</td></tr>
+            <tr><td class="k">Moduli</td><td class="v">Spajanje bez ograničenja</td></tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+
+    <div class="footer">Luxara — Bioklimatske pergole · Katalog 2026 <span class="pageno">03</span></div>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- STRANA 4 — MODEL TERRA                                       -->
+<!-- ============================================================ -->
+<div class="page">
+  <div class="model-no">02</div>
+  <div class="pad">
+    <div class="model-head">
+      <div class="kicker">Model 02 · Prislonjena bioklimatska pergola</div>
+      <div class="rule"></div>
+      <h2 class="title">Luxara Terra</h2>
+      <p class="lede">Produžetak vašeg doma — od zida ka horizontu.</p>
+    </div>
+
+    <div class="art-box">
+      <svg width="150mm" height="74mm" viewBox="0 0 800 395">
+        <g stroke="#2b2f33" fill="none" stroke-width="3" stroke-linecap="round">
+          <!-- zid -->
+          <path d="M270 12 L750 12 L750 305 M270 12 L270 70" stroke-width="2" opacity="0.45"/>
+          <path d="M310 12 L310 58 M390 12 L390 58 M470 12 L470 58 M550 12 L550 58 M630 12 L630 58 M710 12 L710 58" stroke-width="1" opacity="0.25"/>
+          <!-- krovni ram -->
+          <path d="M120 150 L600 150 L750 70 L270 70 Z"/>
+          <path d="M120 150 L120 138 L600 138 L600 150" stroke-width="2.4"/>
+          <path d="M600 138 L750 58 L750 70" stroke-width="2.4"/>
+          <path d="M120 138 L270 58" stroke-width="2.4"/>
+          <g stroke-width="2" stroke="#b08d3e">
+            <path d="M150 134 L630 134 M158 126 L638 126"/>
+            <path d="M186 115 L666 115 M194 107 L674 107"/>
+            <path d="M222 96 L702 96 M230 88 L710 88"/>
+            <path d="M258 77 L738 77 M266 69 L746 69"/>
+          </g>
+          <!-- samo prednji stubovi -->
+          <path d="M126 150 L126 360" stroke-width="5"/>
+          <path d="M594 150 L594 360" stroke-width="5"/>
+          <path d="M60 364 L700 364" stroke-width="1.4" opacity="0.5"/>
+          <path d="M700 364 L790 308" stroke-width="1.4" opacity="0.35"/>
+        </g>
+      </svg>
+    </div>
+
+    <table class="model-cols">
+      <tr>
+        <td class="model-desc">
+          <p class="body">TERRA se oslanja na fasadu objekta i nosi je samo par prednjih stubova — savršeno rešenje za terase uz kuću, stan u prizemlju ili baštu lokala. Vizuelno produžava unutrašnji prostor i stvara prirodan prelaz između doma i dvorišta.</p>
+          <p class="body" style="margin-top:4mm;">Zidni nosač sa skrivenim ankerima preuzima opterećenje bez narušavanja fasade, a kompletna instalacija je gotova za jedan dan — bez građevinskih radova.</p>
+          <div class="dims">
+            <span class="dim-chip">Širina do 4,0 m</span>
+            <span class="dim-chip">Ispad do 4,0 m</span>
+            <span class="dim-chip">Visina do 2,8 m</span>
+          </div>
+        </td>
+        <td class="model-specs">
+          <table class="spec-list">
+            <tr><td class="k">Konstrukcija</td><td class="v">Ekstrudirani aluminijum, plastificiran</td></tr>
+            <tr><td class="k">Montaža</td><td class="v">Zidni nosač + 2 stuba</td></tr>
+            <tr><td class="k">Krov</td><td class="v">Rotirajuće lamele 0–135°</td></tr>
+            <tr><td class="k">Odvod kišnice</td><td class="v">Integrisan, kroz stubove</td></tr>
+            <tr><td class="k">Pogon</td><td class="v">Motor 24 V, daljinski + aplikacija</td></tr>
+            <tr><td class="k">Otpornost na vetar</td><td class="v">do 110 km/h</td></tr>
+            <tr><td class="k">Nosivost snega</td><td class="v">do 150 kg/m²</td></tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+
+    <div class="footer">Luxara — Bioklimatske pergole · Katalog 2026 <span class="pageno">04</span></div>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- STRANA 5 — MODEL VISTA                                       -->
+<!-- ============================================================ -->
+<div class="page">
+  <div class="model-no">03</div>
+  <div class="pad">
+    <div class="model-head">
+      <div class="kicker">Model 03 · Premium pergola sa zatvaranjem</div>
+      <div class="rule"></div>
+      <h2 class="title">Luxara Vista</h2>
+      <p class="lede">Staklena dnevna soba pod otvorenim nebom.</p>
+    </div>
+
+    <div class="art-box">
+      <svg width="150mm" height="74mm" viewBox="0 0 800 395">
+        <g stroke="#2b2f33" fill="none" stroke-width="3" stroke-linecap="round">
+          <path d="M120 150 L600 150 L750 70 L270 70 Z"/>
+          <path d="M120 150 L120 138 L600 138 L600 150" stroke-width="2.4"/>
+          <path d="M600 138 L750 58 L750 70" stroke-width="2.4"/>
+          <path d="M270 70 L270 58 L750 58" stroke-width="2.4"/>
+          <path d="M120 138 L270 58" stroke-width="2.4"/>
+          <g stroke-width="2" stroke="#b08d3e">
+            <path d="M150 134 L630 134 M158 126 L638 126"/>
+            <path d="M186 115 L666 115 M194 107 L674 107"/>
+            <path d="M222 96 L702 96 M230 88 L710 88"/>
+            <path d="M258 77 L738 77 M266 69 L746 69"/>
+          </g>
+          <path d="M126 150 L126 360" stroke-width="5"/>
+          <path d="M594 150 L594 360" stroke-width="5"/>
+          <path d="M744 70 L744 305" stroke-width="3.2" opacity="0.6"/>
+          <path d="M276 70 L276 305" stroke-width="3.2" opacity="0.4"/>
+          <!-- klizna stakla (prednja strana) -->
+          <g stroke-width="1.6" opacity="0.7">
+            <path d="M146 158 L146 356 M264 158 L264 356 M382 158 L382 356 M500 158 L500 356 M576 158 L576 356"/>
+            <path d="M130 168 L590 168"/>
+          </g>
+          <g stroke-width="1" opacity="0.3">
+            <path d="M170 190 L230 330 M300 190 L360 330 M420 190 L480 330"/>
+          </g>
+          <!-- zip screen (bočna strana) -->
+          <g stroke="#b08d3e" stroke-width="1.4" opacity="0.8">
+            <path d="M598 162 L746 84 M598 196 L746 118 M598 230 L746 152 M598 264 L746 186 M598 298 L746 220 M598 332 L746 254"/>
+          </g>
+          <path d="M60 364 L700 364" stroke-width="1.4" opacity="0.5"/>
+          <path d="M700 364 L790 308" stroke-width="1.4" opacity="0.35"/>
+        </g>
+      </svg>
+    </div>
+
+    <table class="model-cols">
+      <tr>
+        <td class="model-desc">
+          <p class="body">VISTA je vrhunac Luxara linije — bioklimatska pergola sa kompletnim obodnim zatvaranjem. Klizna staklena krila bez vertikalnih profila čuvaju pogled, zip screen zavese zaustavljaju sunce, vetar i insekte, a integrisano LED osvetljenje i grejači produžavaju veče do kasno u noć.</p>
+          <p class="body" style="margin-top:4mm;">Dostupna i kao samostojeća i kao prislonjena konstrukcija, u svakoj RAL boji — projektovana da bude najlepša prostorija vašeg doma.</p>
+          <div class="dims">
+            <span class="dim-chip">Širina do 4,5 m</span>
+            <span class="dim-chip">Dubina do 6,0 m</span>
+            <span class="dim-chip">Moduli bez ograničenja</span>
+          </div>
+        </td>
+        <td class="model-specs">
+          <table class="spec-list">
+            <tr><td class="k">Krov</td><td class="v">Rotirajuće lamele 0–135°</td></tr>
+            <tr><td class="k">Stranice</td><td class="v">Klizno staklo + zip screen</td></tr>
+            <tr><td class="k">Osvetljenje</td><td class="v">LED traka po obodu, dimabilna</td></tr>
+            <tr><td class="k">Senzori</td><td class="v">Kiša, vetar, sneg — automatika</td></tr>
+            <tr><td class="k">Grejanje</td><td class="v">Infracrveni paneli (opciono)</td></tr>
+            <tr><td class="k">Otpornost na vetar</td><td class="v">do 120 km/h</td></tr>
+            <tr><td class="k">Nosivost snega</td><td class="v">do 180 kg/m²</td></tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+
+    <div class="footer">Luxara — Bioklimatske pergole · Katalog 2026 <span class="pageno">05</span></div>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- STRANA 6 — TEHNIČKE SPECIFIKACIJE                            -->
+<!-- ============================================================ -->
+<div class="page">
+  <div class="pad">
+    <div class="kicker">Uporedni pregled</div>
+    <div class="rule"></div>
+    <h2 class="title">Tehničke specifikacije</h2>
+    <p class="lede">Tri modela. Jedan standard izrade.</p>
+
+    <table class="specs">
+      <thead>
+        <tr>
+          <th style="width:28%;"></th>
+          <th class="gold">AERO</th>
+          <th class="gold">TERRA</th>
+          <th class="gold">VISTA</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td class="k">Tip konstrukcije</td><td>Samostojeća, 4 stuba</td><td>Prislonjena, 2 stuba</td><td>Samostojeća / prislonjena</td></tr>
+        <tr><td class="k">Maks. širina modula</td><td><strong>4,5 m</strong></td><td><strong>4,0 m</strong></td><td><strong>4,5 m</strong></td></tr>
+        <tr><td class="k">Maks. dubina / ispad</td><td><strong>6,0 m</strong></td><td><strong>4,0 m</strong></td><td><strong>6,0 m</strong></td></tr>
+        <tr><td class="k">Visina</td><td>do 3,0 m</td><td>do 2,8 m</td><td>do 3,0 m</td></tr>
+        <tr><td class="k">Krovne lamele</td><td>Rotacija 0–135°</td><td>Rotacija 0–135°</td><td>Rotacija 0–135°</td></tr>
+        <tr><td class="k">Materijal</td><td colspan="3">Ekstrudirani aluminijum EN AW-6063, elektrostatička plastifikacija</td></tr>
+        <tr><td class="k">Odvod kišnice</td><td colspan="3">Integrisani oluci sa skrivenim odvodom kroz stubove</td></tr>
+        <tr><td class="k">Pogon</td><td colspan="3">Elektromotor 24 V · daljinski upravljač · mobilna aplikacija</td></tr>
+        <tr><td class="k">Otpornost na vetar</td><td>do 120 km/h</td><td>do 110 km/h</td><td>do 120 km/h</td></tr>
+        <tr><td class="k">Nosivost snega</td><td>do 180 kg/m²</td><td>do 150 kg/m²</td><td>do 180 kg/m²</td></tr>
+        <tr><td class="k">LED osvetljenje</td><td>Opciono</td><td>Opciono</td><td><strong>Standard</strong></td></tr>
+        <tr><td class="k">Zip screen zavese</td><td>Opciono</td><td>Opciono</td><td><strong>Standard</strong></td></tr>
+        <tr><td class="k">Klizna stakla</td><td>Opciono</td><td>Opciono</td><td><strong>Standard</strong></td></tr>
+        <tr><td class="k">Senzori (kiša / vetar)</td><td>Opciono</td><td>Opciono</td><td><strong>Standard</strong></td></tr>
+        <tr><td class="k">Boja konstrukcije</td><td colspan="3">Standardne RAL nijanse + bilo koja RAL boja po želji</td></tr>
+        <tr><td class="k">Garancija</td><td colspan="3"><strong>5 godina</strong> na konstrukciju · <strong>2 godine</strong> na motoriku i elektroniku</td></tr>
+      </tbody>
+    </table>
+
+    <p class="body" style="margin-top:7mm; font-size:8pt; color:#8a8f95;">* Navedene dimenzije odnose se na jedan modul. Spajanjem modula postižu se veće površine bez ograničenja. Sve pergole se izrađuju po meri — za nestandardne dimenzije i specifične zahteve kontaktirajte naš tim.</p>
+
+    <div class="footer">Luxara — Bioklimatske pergole · Katalog 2026 <span class="pageno">06</span></div>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- STRANA 7 — BOJE I DODATNA OPREMA                             -->
+<!-- ============================================================ -->
+<div class="page">
+  <div class="pad">
+    <div class="kicker">Personalizacija</div>
+    <div class="rule"></div>
+    <h2 class="title">Boje &amp; oprema</h2>
+    <p class="lede">Detalji koji pergolu čine vašom.</p>
+
+    <div class="swatches" style="margin-top:8mm;">
+      <div class="swatch"><div class="c" style="background:#383e42;"></div><div class="n">RAL 7016</div><div class="d">Antracit siva</div></div>
+      <div class="swatch"><div class="c" style="background:#0e0e10;"></div><div class="n">RAL 9005</div><div class="d">Duboka crna</div></div>
+      <div class="swatch"><div class="c" style="background:#f4f3ee;"></div><div class="n">RAL 9016</div><div class="d">Saobraćajna bela</div></div>
+      <div class="swatch"><div class="c" style="background:#3d3528;"></div><div class="n">RAL 8019</div><div class="d">Sivo braon</div></div>
+      <div class="swatch"><div class="c" style="background:linear-gradient(135deg,#7a5b35,#9c7a4a 45%,#6e5230);"></div><div class="n">Dekor drveta</div><div class="d">Efekat strukture</div></div>
+      <div class="swatch"><div class="c" style="background:linear-gradient(135deg,#7d4a3a 0%,#7d4a3a 25%,#5b6b5a 25%,#5b6b5a 50%,#4a5a70 50%,#4a5a70 75%,#c8a24b 75%);"></div><div class="n">RAL po želji</div><div class="d">Cela RAL karta</div></div>
+    </div>
+
+    <div style="margin-top:6mm;">
+      <table style="width:100%; border-collapse:collapse;">
+        <tr>
+          <td style="width:50%; vertical-align:top; padding-right:7mm;">
+            <table class="opt-table">
+              <tr><td class="ic"><div class="gold-dot">✦</div></td><td class="tx"><h5>LED ambijentalno osvetljenje</h5><p>Dimabilne LED trake u krovnom ramu i lamelama. Toplo belo svetlo, upravljanje daljinskim ili aplikacijom.</p></td></tr>
+              <tr><td class="ic"><div class="gold-dot">✦</div></td><td class="tx"><h5>Zip screen zavese</h5><p>Bočne tekstilne zavese u zip vođicama — zaštita od sunca, vetra i insekata, otporne na udare vetra.</p></td></tr>
+              <tr><td class="ic"><div class="gold-dot">✦</div></td><td class="tx"><h5>Klizna staklena krila</h5><p>Kaljeno staklo 8–10 mm bez vertikalnih profila. Panoramski pogled i tiho klizanje po nerđajućim vođicama.</p></td></tr>
+            </table>
+          </td>
+          <td style="width:50%; vertical-align:top;">
+            <table class="opt-table">
+              <tr><td class="ic"><div class="gold-dot">✦</div></td><td class="tx"><h5>Senzorska automatika</h5><p>Senzori kiše, vetra i snega automatski zatvaraju ili otvaraju krov — pergola brine o sebi i kada niste tu.</p></td></tr>
+              <tr><td class="ic"><div class="gold-dot">✦</div></td><td class="tx"><h5>Infracrveni grejači</h5><p>Diskretno integrisani paneli u krovnoj konstrukciji za prijatnu toplotu i u hladnijim mesecima.</p></td></tr>
+              <tr><td class="ic"><div class="gold-dot">✦</div></td><td class="tx"><h5>Audio sistem</h5><p>Vodootporni zvučnici skriveni u konstrukciji, sa Bluetooth povezivanjem — ambijent zaokružen zvukom.</p></td></tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+    </div>
+
+    <div style="margin-top:6mm; background:#1b1e21; padding:7mm 9mm;">
+      <table style="width:100%; border-collapse:collapse;">
+        <tr>
+          <td style="vertical-align:middle;">
+            <div style="font-size:10.5pt; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:#f1ece1;">Besplatan izlazak na teren i 3D vizualizacija</div>
+            <div style="font-family:'Cormorant',serif; font-style:italic; font-size:11.5pt; color:#b9b2a2; margin-top:2mm;">Pre kupovine — pogledajte kako će pergola izgledati baš na vašoj terasi.</div>
+          </td>
+          <td style="width:34mm; text-align:right; vertical-align:middle;">
+            <div style="display:inline-block; border:0.35mm solid #c8a24b; color:#c8a24b; font-size:8pt; font-weight:700; letter-spacing:0.18em; text-transform:uppercase; padding:3.5mm 5mm;">Zakažite</div>
+          </td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="footer">Luxara — Bioklimatske pergole · Katalog 2026 <span class="pageno">07</span></div>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- STRANA 8 — KONTAKT                                           -->
+<!-- ============================================================ -->
+<div class="page dark">
+  <div class="cover-frame"></div>
+  <div class="pad" style="padding:26mm;">
+    <div style="text-align:center; margin-top:10mm;">
+      <div class="cover-top">AG Group</div>
+      <div style="font-size:30pt; font-weight:800; letter-spacing:0.30em; color:#f1ece1; margin-top:6mm; margin-left:0.30em;">LUXARA</div>
+      <div class="gold-line"></div>
+      <div class="cover-tag" style="margin-top:6mm;">Od prve skice do poslednjeg šrafa — mi brinemo o svemu.</div>
+    </div>
+
+    <table class="steps" style="margin-top:14mm;">
+      <tr>
+        <td><div class="num">1</div><h5>Konsultacija</h5><p>Pozovite nas ili pošaljite upit — razgovaramo o vašim željama i prostoru.</p></td>
+        <td><div class="num">2</div><h5>Merenje i ponuda</h5><p>Besplatan izlazak na teren, precizno merenje i detaljna ponuda sa 3D prikazom.</p></td>
+        <td><div class="num">3</div><h5>Izrada po meri</h5><p>Proizvodnja vaše pergole od premium materijala, u boji i dimenzijama po želji.</p></td>
+        <td><div class="num">4</div><h5>Montaža</h5><p>Profesionalna ugradnja za 1–2 dana, obuka za korišćenje i garancija do 5 godina.</p></td>
+      </tr>
+    </table>
+
+    <div class="contact-card">
+      <div class="contact-row"><span class="lbl">Telefon</span> +381 ·· ··· ····</div>
+      <div class="contact-row"><span class="lbl">E-mail</span> ····@aggroup.rs</div>
+      <div class="contact-row"><span class="lbl">Web</span> luxara.aggroup.rs</div>
+      <div class="contact-row"><span class="lbl">Adresa</span> ····························</div>
+    </div>
+
+    <div style="position:absolute; bottom:16mm; left:0; right:0; text-align:center; font-size:7.5pt; font-weight:600; letter-spacing:0.30em; text-transform:uppercase; color:#6f7479;">
+      Luxara · Bioklimatske pergole · Katalog 2026
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
